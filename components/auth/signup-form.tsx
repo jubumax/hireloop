@@ -65,7 +65,7 @@ export function SignUpForm({ redirectTo }: { redirectTo?: string }) {
     uploadId.current += 1
     const currentUpload = uploadId.current
 
-    const apiKey = process.env.NEXT_PUBLIC_IMGBB_API_KEY
+    const apiKey = process.env.IMGBB_API_KEY
 
     if (!apiKey) {
       setImageError("Image upload is not configured (missing IMGBB API key).")
